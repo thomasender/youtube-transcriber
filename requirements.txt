@@ -1,0 +1,5 @@
+yt-dlp
+whisper
+ffmpeg-python
+torch
+numpy
