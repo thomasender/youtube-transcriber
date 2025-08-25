@@ -82,8 +82,20 @@ Whisper Not Working
 Ensure that torch is installed and compatible with your hardware.
 For GPU support, install a GPU-compatible version of PyTorch from PyTorch.org.
 
-🛡 License
-This project is licensed under the MIT License. See the LICENSE file for details.
+🌐 Supported Platforms
+This script leverages yt-dlp, a powerful tool that supports downloading audio from numerous platforms. While primarily designed for YouTube, it can also work with the following platforms, provided the URLs are accessible:
+
+YouTube
+Vimeo
+Facebook
+Instagram
+Twitter
+Twitch (clips and past broadcasts)
+SoundCloud
+Dailymotion
+And many more! (See the full list of supported sites: yt-dlp Supported Sites)
+⚠️ Disclaimer
+These platforms have not been tested in-depth with this script. Compatibility and functionality may vary depending on the platform or specific content. Users are encouraged to test and report issues if encountered.
 
 💡 Acknowledgments
 

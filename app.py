@@ -1,3 +1,9 @@
+# YouTube Audio Downloader & Transcriber
+# Copyright (c) 2025 [Your Name]
+#
+# Licensed under the MIT License.
+# See the LICENSE file in the project root for full license information.
+
 import sys
 import os
 import time
